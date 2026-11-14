@@ -2,7 +2,52 @@
 
 ScenarioLab is a decision-simulation platform. Players make bounded decisions, a deterministic simulation engine calculates their numeric consequences, and optional AI can supply validated explanations and candidate Director situations without becoming the source of truth. Game events are curated scenario data; AI does not generate or select events.
 
-The first playable definition is **Startup Survival**: manage a startup over 12 monthly turns, balance resources and operating metrics, respond to events, and receive an ending report. The official catalog also includes **Cybersecurity Crisis** and **Space Colony**, which remain clearly marked as planned until their complete definitions and tests exist.
+The first playable definition is **Startup Survival**: manage a startup over 12 monthly turns, balance resources and operating metrics, respond to events, and receive an ending report. The catalog also includes **Cybersecurity Crisis** (contain an escalating attack over 12 decision rounds) and **Space Colony** (sustain a 50-astronaut Mars colony over 12 mission cycles). All three scenarios are playable.
+
+## Gameplay Showcase
+
+Explore three strategic simulations in ScenarioLab: a startup fighting for runway, an incident-response team containing an attack, and a Mars colony managing its reserves. Every number on screen comes from the deterministic Python engine.
+
+![ScenarioLab gameplay showcase: scenario selection, Startup Survival, Cybersecurity Crisis, Space Colony, the AI Scenario Director, and a final report](docs/images/scenariolab-showcase.gif)
+
+**Play it live:** [scenariolab-38a.pages.dev](https://scenariolab-38a.pages.dev). The API runs on a free instance, so the first request after a quiet period can take up to about a minute.
+
+### Screenshots
+
+These were captured from the deployed application in Dark Mode. Select any image to open it at full resolution.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="docs/images/scenariolab/01-scenario-selection.png"><img src="docs/images/scenariolab/01-scenario-selection.png" alt="Scenario library showing Startup Survival, Cybersecurity Crisis, and Space Colony as available" width="100%"></a>
+      <br><b>Scenario selection.</b> Three playable scenarios, each with its own metrics, objective, and accent.
+    </td>
+    <td width="50%" valign="top">
+      <a href="docs/images/scenariolab/02-startup-survival.png"><img src="docs/images/scenariolab/02-startup-survival.png" alt="Startup Survival at month 4 with cash, revenue, and expense metrics, the Competitor Price Cut event, and decision history" width="100%"></a>
+      <br><b>Startup Survival.</b> Financial KPIs with trends and critical thresholds, a curated event, and the decision log.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="docs/images/scenariolab/03-cybersecurity-crisis.png"><img src="docs/images/scenariolab/03-cybersecurity-crisis.png" alt="Cybersecurity Crisis at round 5 with System Integrity, Threat Level, Attacker Momentum, and response decisions" width="100%"></a>
+      <br><b>Cybersecurity Crisis.</b> Threat Level rises with Attacker Momentum each round while you protect integrity, continuity, and trust.
+    </td>
+    <td width="50%" valign="top">
+      <a href="docs/images/scenariolab/04-space-colony.png"><img src="docs/images/scenariolab/04-space-colony.png" alt="Space Colony at cycle 5 with oxygen, food, and energy reserves and balances, crew morale, and a Solar Storm event" width="100%"></a>
+      <br><b>Space Colony.</b> Oxygen, food, and energy reserves change by their per-cycle balances; crew morale and colony integrity must hold.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="docs/images/scenariolab/05-director.png"><img src="docs/images/scenariolab/05-director.png" alt="AI Scenario Director in Startup Survival showing an authored fallback situation with three choices and authoritative previews" width="100%"></a>
+      <br><b>AI Scenario Director (Startup Survival).</b> A signed situation labeled <i>Authored fallback</i>. Live AI generation is disabled in production, and each choice shows an engine-calculated preview.
+    </td>
+    <td width="50%" valign="top">
+      <a href="docs/images/scenariolab/06-final-report.png"><img src="docs/images/scenariolab/06-final-report.png" alt="Space Colony final report showing Victory, Colony Sustained, and initial versus final metrics" width="100%"></a>
+      <br><b>Final report.</b> A 12-cycle Space Colony victory with initial and final values for every metric.
+    </td>
+  </tr>
+</table>
 
 ## Project status
 
